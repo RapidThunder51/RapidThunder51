@@ -1,16 +1,16 @@
-## Hi there 👋
+# Howdy, I'm RapidThunder51 🔧
 
-<!--
-**RapidThunder51/RapidThunder51** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer · learning Slovak & Norwegian
 
-Here are some ideas to get you started:
+> Hey all — Researcher · Go & Docker · learning Turkish · CTFs 🍕 📚
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Enjoys blogging. Happiest with a coffee and a blank page.
+
+**What are you interested in?**
+Mostly debugging, databases and automation.
+
+**What do you do?**
+I'm a backend engineer. Enjoy the process. Based in Yokohama.
+
+_Cheers!_
